@@ -1,0 +1,10 @@
+build/
+*.so
+*.egg-info/
+__pycache__/
+*.pyc
+/data
+/output/
+*.pth
+*.pkl
+pcdet/version.py

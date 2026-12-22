@@ -1,0 +1,14 @@
+# numpy stays < 2: OpenPCDet 0.3 / numba code paths are not numpy-2 clean
+numpy==1.26.4
+numba==0.60.0
+scipy==1.13.1
+scikit-image==0.22.0
+easydict==1.13
+PyYAML==6.0.2
+tqdm==4.66.5
+tensorboardX==2.6.2.2
+prefetch_generator==1.0.3
+fire==0.7.0
+opencv-python-headless==4.10.0.84
+matplotlib==3.9.2
+kornia==0.7.3
